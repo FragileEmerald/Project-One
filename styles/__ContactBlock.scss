@@ -1,0 +1,241 @@
+.contact__block {
+    padding-top: 50px;
+    font-family: 'Open Sans', sans-serif;
+    @media (max-width: 860px) {
+        padding-top: 40px;
+    }
+    @media (max-width: 480px) {
+        padding-top: 25px;
+    }
+}
+
+.contact__title {
+    font-size: 22px;
+    font-weight: 200;
+    text-align: center;
+    @media (max-width: 860px) {
+        font-size: 20px;
+    }
+    @media (max-width: 480px) {
+        font-size: 16px;
+    }
+}
+
+.contact__line {
+    border-bottom: 1px solid rgb(0, 0, 0, 0.8);
+    width: 55px;
+    margin: 0 auto;
+    margin-top: 15px;
+    @media (max-width: 480px) {
+        width: 45px;
+    }
+}
+
+.contact__title__text {
+    text-align: center;
+    margin-top: 13px;
+    font-size: 12px;
+    line-height: 18px;
+    color: rgb(168, 168, 168);
+    @media (max-width: 480px) {
+        line-height: 12px;
+        font-size: 10px;
+    }
+}
+
+.contact__inputsblock {
+    display: flex;
+    width: 800px;
+    margin: 0 auto;
+    margin-top: 50px;
+    @media (max-width: 860px) {
+        width: 600px;
+    }
+    @media (max-width: 640px) {
+        width: 400px;
+        margin-top: 30px;
+    }
+    @media (max-width: 420px) {
+        width: 200px;
+        flex-direction: column;
+    }
+}
+
+.contact__inputs {
+    width: 550px;
+    display: flex;
+    flex-direction: column;
+    padding-right: 25px;
+    @media (max-width: 860px) {
+        width: 450px;
+    }
+    @media (max-width: 640px) {
+        width: 300px;
+    }
+    @media (max-width: 420px) {
+        width: 100%;
+        padding-right: 0;
+    }
+}
+
+.contactinput__name,
+.contactinput__mail {
+    height: 40px;
+    @media (max-width: 860px) {
+        height: 30px;
+    }
+    @media (max-width: 640px) {
+        height: 20px;
+    }
+}
+
+.contactinput__mail,
+.contactinput__message {
+    margin-top: 20px;
+    @media (max-width: 860px) {
+        margin-top: 15px;
+    }
+    @media (max-width: 640px) {
+        margin-top: 10px;
+    }
+}
+
+.contactinput__message {
+    height: 125px;
+    padding-top: 10px;
+    font-family: inherit;
+    resize: none;
+    @media (max-width: 860px) {
+        height: 100px;
+    }
+    @media (max-width: 640px) {
+        padding-top: 7px;
+    }
+}
+
+.contactinput__name,
+.contactinput__mail,
+.contactinput__message {
+    font-size: 12px;
+    font-weight: 600;
+    padding-left: 15px;
+    border: 1px solid rgb(219, 219, 219);
+    @media (max-width: 860px) {
+        font-size: 10px;
+    }
+    @media (max-width: 640px) {
+        font-size: 8px;
+        padding-left: 10px;
+    }
+}
+
+.contactinput__name:focus::placeholder,
+.contactinput__mail:focus::placeholder,
+.contactinput__message:focus::placeholder {
+    color: transparent;
+}
+
+.contact__contacts {
+    display: flex;
+    flex-direction: column;
+    @media (max-width: 420px) {
+        padding-top: 10px;
+        text-align: center;
+    }
+}
+
+.contacts__title,
+.contacts__numbers,
+.contacts__adress {
+    font-size: 12px;
+    display: block;
+    @media (max-width: 860px) {
+        font-size: 10px;
+    }
+    @media (max-width: 640px) {
+        font-size: 8px;
+    }
+}
+
+.contacts__title {
+    font-weight: 600;
+}
+
+.contacts__numbers,
+.contacts__adress {
+    color: rgb(168, 168, 168);
+    margin-top: 15px;
+    line-height: 16px;
+    @media (max-width: 640px) {
+        margin-top: 5px;
+    }
+    @media (max-width: 420px) {
+        line-height: 10px;
+    }
+}
+
+.contacts__title__two {
+    margin-top: 60px;
+    @media (max-width: 860px) {
+        margin-top: 45px;
+    }
+    @media (max-width: 640px) {
+        margin-top: 40px;
+    }
+    @media (max-width: 420px) {
+        margin-top: 10px;
+    }
+}
+
+.contact__button {
+    border: none;
+    cursor: pointer;
+    background-color: rgb(0, 199, 252);
+    display: block;
+    margin: 0 auto;
+    width: 140px;
+    height: 40px;
+    margin-top: 30px;
+    font-size: 12px;
+    color: white;
+    @media (max-width: 640px) {
+        width: 100px;
+        height: 30px;
+        font-size: 10px;
+    }
+    @media (max-width: 420px) {
+        margin-top: 20px;
+        width: 80px;
+        height: 25px;
+        font-size: 8px;
+    }
+}
+
+.contact__button:hover {
+    background-color: rgb(2, 136, 173);
+}
+
+.button__notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #4caf50;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 5px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  font-family: sans-serif;
+  z-index: 999;
+  opacity: 0;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  transform: translateY(-10px);
+}
+
+.button__notification.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.button__notification.error {
+  background: #f44336;
+}

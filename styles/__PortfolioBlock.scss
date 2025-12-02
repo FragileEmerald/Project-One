@@ -1,0 +1,324 @@
+.portfolio__block {
+    padding-top: 50px;
+    font-family: 'Open Sans', sans-serif;
+@media (max-width: 860px) {
+        padding-top: 40px;
+    }
+
+@media (max-width: 480px) {
+        padding-top: 25px;
+    }
+}
+
+.portfolio__title {
+    font-size: 22px;
+    font-weight: 200;
+    text-align: center;
+
+@media (max-width: 860px) {
+        font-size: 20px;
+    }
+
+@media (max-width: 480px) {
+        font-size: 16px;
+    }
+}
+
+.portfolio__line {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.8);
+    width: 55px;
+    margin: 15px auto 0 auto;
+
+@media (max-width: 480px) {
+        width: 45px;
+    }
+}
+
+.portfolio__title__text {
+    text-align: center;
+    margin-top: 13px;
+    font-size: 12px;
+    line-height: 18px;
+    color: rgb(168, 168, 168);
+
+@media (max-width: 480px) {
+        line-height: 12px;
+        font-size: 10px;
+    }
+}
+
+.portfolio__gallerytabs {
+    width: 360px;
+    margin: 0 auto;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-evenly;
+@media (max-width: 720px) {
+        margin-top: 30px;
+    }
+
+@media (max-width: 480px) {
+       margin: 0 auto;
+       margin-top: 20px;
+       width: 280px;
+    }
+}
+
+.portfolio__filterbutton {
+    font-size: 14px;
+    background-color: white;
+    border: none;
+    height: 25px;
+    padding: 5px 10px;
+    cursor: pointer;
+@media (max-width: 480px) {
+        font-size: 10px;
+    }
+}
+
+.portfolio__filterbutton:hover {
+    background-color: rgba(92, 220, 255, 0.5);
+}
+
+.portfolio__gallery {
+    margin-top: 35px;
+    display: flex;
+    flex-wrap: wrap;
+@media (max-width: 1139px) {
+        justify-content: center;
+  }
+@media (max-width: 880px) {
+        display: grid;
+        grid-template-columns: repeat(2, auto);
+    }
+@media (max-width: 480px) {
+        margin-top: 15px;
+    }
+}
+
+.portfolio__galleryimage {
+    width: 285px;
+    height: 210px;
+    opacity: 1;
+    transition: opacity 0.1s ease; 
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+@media (max-width: 1139) {
+        width: 300px;
+}
+@media (max-width: 720px) {
+        width: 260px;
+        height: 200px;
+    }
+@media (max-width: 540px) {
+        width: 180px;
+        height: 140px;
+    }
+@media (max-width: 365px) {
+        width: 160px;
+        height: 120px;
+    }
+}
+
+.portfolio__galleryimage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.portfolio__filterbutton.active {
+    background-color: rgba(0, 199, 252, 0.5);
+}
+
+.gallery__overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background: rgba(255, 255, 255);
+    color: rgb(0, 0, 0);
+    padding: 15px 0 10px 20px;
+    opacity: 0;
+    transform: translateY(100%);
+    transition: opacity 0.1s ease, transform 0.1s ease;
+    z-index: 2;
+}
+
+.portfolio__galleryimage::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0);
+    transition: background 0.2s ease;
+    z-index: 1;
+}
+
+.portfolio__galleryimage:hover::before {
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.portfolio__galleryimage:hover .gallery__overlay {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.gallery__title {
+    font-size: 18px;
+}
+
+.gallery__genre {
+    font-size: 14px;
+    color: rgb(0, 199, 252);
+}
+
+.gallery__modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.85);
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(5px);
+}
+
+.gallery__modal.is-open {
+   display: flex;
+}
+
+.modal__image {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.3);
+    animation: fadeIn 0.3s ease;
+}
+
+.modal__close {
+    position: absolute;
+    top: 25px;
+    right: 40px;
+    color: white;
+    font-size: 44px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.modal__close:hover {
+    color: #ccc;
+}
+
+body.modal-open {
+  overflow: hidden;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.portfolio__buttonmore {
+    display: block;
+    margin: 25px auto 0 auto;
+    width: 120px;
+    height: 30px;
+    background-color: rgb(0, 199, 252);
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+@media (max-width: 480px) {
+        font-size: 12px;
+        width: 100px;
+        height: 25px;
+    }
+}
+
+.portfolio__buttonmore:hover {
+    background-color: rgb(2, 136, 173);
+}
+
+.portfolio__videoblock {
+    height: 380px;
+    margin-top: 80px;
+    position: relative;
+    overflow: hidden;
+    padding-top: 100px;
+@media (max-width: 480px) {
+        margin-top: 40px;
+        height: 300px;
+        padding-top: 80px;
+    }
+}
+
+.portfolio__videoblock video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: 0;
+}
+
+.portfolio__videocontent {
+    height: 180px;
+    background-color: rgba(0, 199, 252, 0.5);
+    position: relative;
+    z-index: 1;
+    color: white;
+    text-align: center;
+    padding-top: 30px;
+@media (max-width: 480px) {
+        height: 140px;
+        padding-top: 20px;
+    }
+}
+
+.videocontent__title {
+    font-size: 20px;
+    font-weight: 250;
+@media (max-width: 480px) {
+        font-size: 18px;
+    }
+}
+
+.videocontent__span {
+    font-size: 14px;
+    display: block;
+    margin-top: 20px;
+@media (max-width: 480px) {
+        font-size: 12px;
+    }
+}
+
+
+.videocontent__button {
+    background-color: rgb(31, 32, 33);
+    border: none;
+    cursor: pointer;
+    width: 100px;
+    height: 25px;
+    line-height: 15px;
+    font-size: 14px;
+    color: white;
+    margin-top: 35px;
+@media (max-width: 480px) {
+        margin-top: 20px;
+        font-size: 10px;
+        width: 80px;
+        height: 20px;
+    }
+}
+
+.videocontent__button:hover {
+    background-color: black;
+}

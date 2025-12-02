@@ -1,0 +1,90 @@
+footer {
+    margin-top: 50px;
+    height: 240px;
+    background-image: url("images/FooterBG.png");
+    background-size: cover;
+    padding-top: 60px;
+    font-family: 'Open Sans', sans-serif;
+    @media (max-width: 720px) {
+        padding-top: 40px;
+    }
+    @media (max-width: 480px) {
+        height: 180px;
+        margin-top: 40px;
+        padding-top: 25px;
+    }
+}
+
+.footer__logo {
+    width: 100px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    @media (max-width: 480px) {
+        width: 75px;
+    }
+}
+
+.footer__title {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+    font-weight: 200;
+    margin-top: 15px;
+    @media (max-width: 720px) {
+        font-size: 12px;
+    }
+    @media (max-width: 480px) {
+        font-size: 10px;
+    }
+}
+
+.footer__line {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.8);
+    width: 140px;
+    margin: 0 auto;
+    margin-top: 15px;
+    @media (max-width: 720px) {
+        width: 100px;
+    }
+}
+
+.footer__icons {
+    display: flex;
+    margin: 0 auto;
+    width: 100px;
+    justify-content: space-between;
+    margin-top: 5px;
+    @media (max-width: 480px) {
+        margin-top: 0;
+    }
+}
+
+.footer__icon {
+    color: white;
+    font-size: 12px;
+    cursor: pointer;
+    @media (max-width: 720px) {
+        font-size: 10px;
+    }
+    @media (max-width: 480px) {
+        font-size: 8px;
+    }
+}
+
+.footer__copyright {
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+    font-size: 12px;
+    @media (max-width: 720px) {
+        font-size: 10px;
+    }
+    @media (max-width: 480px) {
+        font-size: 8px;
+    }
+}
+
+.copyright__casper {
+    color: rgb(0, 199, 252);
+}

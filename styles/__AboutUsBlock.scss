@@ -1,0 +1,437 @@
+.aboutus__block {
+    padding-top: 50px;
+    font-family: 'Open Sans', sans-serif;
+    @media (max-width: 860px) { 
+        padding-top: 40px; 
+    }
+    @media (max-width: 480px) { 
+        padding-top: 25px; 
+    }
+}
+
+.aboutus__title {
+    font-size: 22px;
+    font-weight: 200;
+    text-align: center;
+    @media (max-width: 860px) {
+        font-size: 20px; 
+    }
+    @media (max-width: 480px) {
+        font-size: 16px; 
+    }
+}
+
+.aboutus__line {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.8);
+    width: 55px;
+    margin: 0 auto;
+    margin-top: 15px;
+    @media (max-width: 480px) {
+        width: 45px;
+    }
+}
+
+.aboutus__title__text {
+    text-align: center;
+    margin-top: 13px;
+    font-size: 12px;
+    line-height: 18px;
+    color: rgb(168, 168, 168);
+    @media (max-width: 480px) {
+        line-height: 12px; 
+        font-size: 10px;
+    }
+}
+
+.aboutus__scoresblock {
+    position: relative;
+    width: 100%;
+    height: 240px;
+    margin-top: 200px;
+    padding-top: 50px;
+    @media (max-width: 660px) { 
+        margin-top: 160px; 
+        height: 220px; 
+        padding-top: 40px;
+    }
+}
+
+.aboutus__scoresblock::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("images/AboutUsScoresBG.png");
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+
+.aboutus__pepe {
+    position: absolute;
+    bottom: 80%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 0;
+    width: 200px;
+    height: auto;
+    @media (max-width: 720px) {
+        width: 160px; 
+        bottom: 85%;
+    }
+}
+
+.scoresblock__block {
+    width: 800px;
+    height: 140px;
+    z-index: 2;
+    background-color: rgba(0, 199, 252, 0.5);
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 10px 60px 20px 60px;
+    color: white;
+    @media (max-width: 870px) {
+        width: 600px;
+    }
+    @media (max-width: 660px) {
+        width: 480px; 
+        padding: 10px 30px 20px 30px;
+    }
+    @media (max-width: 480px) {
+        width: 320px; 
+        padding: 10px 10px 20px 10px;
+    }
+}
+
+.scoresblock__cell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    text-align: center;
+}
+
+.scorescell__number {
+    font-size: 44px;
+    font-weight: 600;
+    @media (max-width: 870px) {
+        font-size: 40px; 
+    }
+    @media (max-width: 660px) {
+        font-size: 32px;
+    }
+    @media (max-width: 480px) {
+        font-size: 24px; 
+    }
+}
+
+.scorescell__activity {
+    font-size: 12px;
+    @media (max-width: 660px) {
+        font-size: 10px; 
+    }
+}
+
+.scores__icon {
+    color: black;
+    font-size: 22px;
+    @media (max-width: 660px) {
+        font-size: 18px; 
+    }
+}
+
+.aboutus__testimonialsblock {
+    margin-top: 70px;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    @media (max-width: 720px) {
+        gap: 50px; 
+        margin-top: 40px; 
+    }
+    @media (max-width: 480px) {
+        gap: 20px; 
+        margin-top: 20px; 
+    }
+}
+
+.testimonials__cell {
+    width: 350px;
+    text-align: center;
+    @media (max-width: 720px) {
+        width: 300px; 
+    }
+    @media (max-width: 480px) {
+        width: 150px; 
+    }
+    @media (max-width: 350px) {
+        width: 130px; 
+    }
+}
+
+.testimonialscell__title {
+    font-size: 18px;
+    color: black;
+    @media (max-width: 480px) {
+        font-size: 16px; 
+    }
+}
+
+.testimonialscell__span {
+    margin-top: 13px;
+    font-size: 12px;
+    line-height: 18px;
+    color: rgb(168, 168, 168);
+    @media (max-width: 480px) {
+        font-size: 10px;
+        line-height: 6px; 
+    }
+}
+
+.progressbar__block {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+    margin-top: 20px;
+    @media (max-width: 480px) {
+        gap: 40px;
+    }
+}
+
+.progressbar__text {
+    font-size: 14px;
+    font-weight: 400;
+    margin-left: 3px;
+    @media (max-width: 720px) {
+        font-size: 12px; 
+    }
+    @media (max-width: 480px) {
+        font-size: 10px; 
+    }
+}
+
+.progressbar__bar {
+    margin-top: 3px;
+    width: 100%;
+    height: 20px;
+    background-color: rgb(219, 219, 219);
+    @media (max-width: 720px) {
+        height: 15px; 
+    }
+    @media (max-width: 480px) {
+        height: 14px; 
+    }
+}
+
+.progressbar__adobefill,
+.progressbar__htmlfill,
+.progressbar__javafill,
+.progressbar__phpfill {
+    height: 100%;
+    background-color: rgb(0, 199, 252);
+    position: relative;
+}
+
+.progressbar__adobefill { width: 95%; }
+.progressbar__htmlfill { width: 93%; }
+.progressbar__javafill { width: 85%; }
+.progressbar__phpfill { width: 87%; }
+
+.progressbar__label {
+    position: absolute;
+    bottom: 100%;
+    right: 0;
+    transform: translate(50%, -4px);
+    background: black;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 1px 4px;
+    white-space: nowrap;
+    @media (max-width: 720px) {
+        font-size: 12px; 
+    }
+    @media (max-width: 480px) {
+        font-size: 10px; 
+    }
+}
+
+.reviews {
+    width: 100%;
+    max-width: 500px;
+    margin: 40px auto;
+    text-align: center;
+    position: relative;
+}
+
+.reviews__container {
+    position: relative;
+    overflow: hidden;
+    min-height: 180px;
+    display: flex;
+}
+
+.reviews__page {
+    display: none;
+    flex-direction: column;
+    gap: 35px;
+    @media (max-width: 720px) {
+        padding-left: 15px; 
+    }
+    @media (max-width: 480px) {
+        gap: 25px; 
+    }
+}
+
+.reviews__page.active { 
+    display: flex; 
+}
+
+.review {
+    display: flex;
+    text-align: left;
+    position: relative;
+    min-height: 120px;
+    @media (max-width: 480px) {
+        flex-direction: column; 
+        min-height: 160px;
+    }
+}
+
+.review__avatar {
+    flex-shrink: 0;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    @media (max-width: 720px) {
+        width: 65px; 
+        height: 65px; 
+    }
+    @media (max-width: 480px) {
+        margin: 0 auto;
+        width: 40px;
+        height: 40px; 
+    }
+}
+
+.review__text {
+    font-size: 14px;
+    line-height: 1.3;
+    @media (max-width: 720px) {
+        font-size: 12px; 
+        line-height: 1; 
+    }
+    @media (max-width: 480px) {
+        font-size: 10px; 
+        margin-top: 5px; 
+        text-align: center; 
+    }
+}
+
+.reviews__dots {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    gap: 8px;
+}
+
+.reviews__dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #ccc;
+    cursor: pointer;
+    transition: background 0.3s;
+    @media (max-width: 720px) {
+        width: 6px; height: 6px; 
+    }
+}
+
+.reviews__dot.active { background: rgb(0, 199, 252); }
+
+.reviewer__name {
+    font-size: 14px;
+    color: rgb(168, 168, 168);
+    position: absolute;
+    bottom: 10%;
+    right: 0%;
+    @media (max-width: 720px) {
+        font-size: 12px; 
+        bottom: 10px; 
+    }
+    @media (max-width: 480px) {
+        bottom: -30px;
+        font-size: 10px;
+        right: 5px;
+    }
+}
+
+.review__line {
+    border-bottom: 1px solid rgb(168, 168, 168);
+    position: absolute;
+    width: 100%;
+    bottom: 0%;
+    @media (max-width: 480px) {
+        bottom: -45px; 
+    }
+}
+
+.aboutus__quote {
+    margin-top: 20px;
+    width: 100%;
+    height: 200px;
+    text-align: center;
+    padding: 50px 200px 50px 200px;
+    background-image: url("images/AbousUsQuoteBG.png");
+    background-size: cover;
+    color: white;
+    @media (max-width: 880px) {
+        padding: 40px 160px 50px 160px; 
+    }
+    @media (max-width: 560px) {
+        padding: 20px 120px 30px 120px; 
+        height: 160px; 
+    }
+    @media (max-width: 420px) {
+        padding: 20px 50px 30px 50px; 
+    }
+}
+
+.aboutusquote__title {
+    font-size: 22px;
+    font-weight: 200;
+    @media (max-width: 880px) {
+        font-size: 18px; 
+    }
+    @media (max-width: 560px) {
+        font-size: 16px; 
+    }
+}
+
+.aboutusquote__titlename {
+    display: block;
+    margin-top: 15px;
+    font-size: 16px;
+    @media (max-width: 880px) {
+        font-size: 14px; 
+    }
+    @media (max-width: 560px) {
+        font-size: 12px; 
+    }
+}
+
+.review__textblock {
+    margin-left: 20px;
+    position: relative;
+    @media (max-width: 480px) {
+        margin-top: 10px;
+        margin-left: 0;
+    }
+}
+

@@ -1,0 +1,25 @@
+@import "styles/__MainHeader";
+@import "styles/_ServicesBlock";
+@import "styles/_PortfolioBlock";
+@import "styles/_AboutUsBlock";
+@import "styles/_PricingBlock";
+@import "styles/_ContactBlock";
+@import "styles/_Footer";
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.main__page {
+    width: 100%;
+    max-width: 1140px;
+    background-color: white;
+    margin: 0 auto;
+}
+
+html {
+    scroll-behavior: smooth;
+}
