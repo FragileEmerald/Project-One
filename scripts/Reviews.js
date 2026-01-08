@@ -11,8 +11,11 @@ document.addEventListener("DOMContentLoaded", () => {
   fetch(API_URL)
     .then(res => res.json())
     .then(allReviews => {
-      allReviews.sort((a, b) => new Date(a.createdAt) - new Date(b.createdAt));
-      const latest = allReviews.slice(-totalNeeded);
+      // Было: allReviews.sort((a, b) => new Date(a.createdAt) - new Date(b.createdAt));
+      // Изменено в связи с иммутабельностью, чтобы не мутировать исходный массив.
+      
+      const sortedReviews = [...allReviews].sort((a, b) => new Date(a.createdAt) - new Date(b.createdAt));
+      const latestReviews = sortedReviews.slice(-totalNeeded);
 
       container.innerHTML = "";
       dotsContainer.innerHTML = "";
@@ -24,7 +27,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const start = pageIndex * perPage;
         const end = start + perPage;
-        const pageReviews = latest.slice(start, end);
+        const pageReviews = latestReviews.slice(start, end);
 
         pageReviews.forEach(fetchedReview => {
           const text = fetchedReview.review || "";
